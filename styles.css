@@ -37,3 +37,10 @@ h1{
     margin: 0 0 2rem 0;
 }
 
+@media (max-width: 600px) {
+    h1{
+    font-size: 7rem;    
+    }
+}
+
+
